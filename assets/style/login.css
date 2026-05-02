@@ -1,0 +1,122 @@
+body {
+  background: #181818 url("../assets/imagenes/Mercedes 2.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(24,24,24,0.78);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.login-container {
+  max-width: 380px;
+  width: 100%;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+  margin: auto;
+}
+
+.footer-frame {
+  width: 100%;
+  height: 64px;
+  border: none;
+  display: block;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.login-card {
+  background: rgba(34, 34, 34, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.32);
+  padding: 2.4rem 2rem 2rem;
+  color: #fff;
+  position: relative;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  margin-top: -1rem;
+}
+
+.login-brand-logo {
+  height: 26px;
+  margin-right: 8px;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-brand-name {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #FFD600;
+}
+
+.form-control {
+  background: #181818;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.form-control:focus {
+  border-color: #FFD600;
+  box-shadow: 0 0 0 0.2rem rgba(255,214,0,0.15);
+}
+
+.btn-login {
+  background: #FFD600;
+  color: #222;
+  width: 100%;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-top: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-login:hover {
+  background: #fff;
+  color: #FFD600;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.login-register-link {
+  color: #ffd600;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2rem 1.25rem 1.5rem;
+  }
+}

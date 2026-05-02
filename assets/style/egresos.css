@@ -1,0 +1,147 @@
+.page-intro {
+  margin: 0.75rem 0 0;
+  color: rgba(226, 232, 240, 0.8);
+  line-height: 1.6;
+}
+
+.page-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f4b400, #ffcf33);
+  color: #0f172a;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(244, 180, 0, 0.24);
+}
+
+.inventory-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.inventory-form--three-columns {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.form-field {
+  grid-column: span 3;
+}
+
+.form-field--wide {
+  grid-column: span 4;
+}
+
+.form-field--action {
+  display: flex;
+}
+
+.inventory-input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  border-radius: 16px;
+  background: rgba(148, 163, 184, 0.14);
+  color: #f7f7fb;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.inventory-input::placeholder {
+  color: rgba(226, 232, 240, 0.68);
+}
+
+.inventory-input:focus,
+.inventory-select:focus {
+  outline: none;
+  background: rgba(148, 163, 184, 0.2);
+  border-color: rgba(244, 180, 0, 0.75);
+  box-shadow: 0 0 0 0.18rem rgba(244, 180, 0, 0.2);
+}
+
+.inventory-select {
+  appearance: none;
+}
+
+.inventory-select option {
+  background: #0f172a;
+  color: #f7f7fb;
+}
+
+.inventory-button {
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f4b400, #ffd54f);
+  color: #08101f;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inventory-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px rgba(244, 180, 0, 0.22);
+}
+
+.table-shell {
+  overflow-x: auto;
+  border-radius: 18px;
+}
+
+.inventory-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+.inventory-table th,
+.inventory-table td {
+  padding: 1rem;
+  vertical-align: middle;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .inventory-form--three-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-field,
+  .form-field--wide {
+    grid-column: span 1;
+  }
+
+  .form-field--action {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-container {
+    padding: 1.4rem 1rem;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .inventory-form--three-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .form-field,
+  .form-field--wide,
+  .form-field--action {
+    grid-column: auto;
+  }
+}

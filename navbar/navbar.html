@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- [NAVBAR 1] Favicon -->
+    <link rel="icon" href="../assets/imagenes/sport-car.png" type="image/png">
+  <!-- [NAVBAR 2] Meta y recursos principales -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> WorldCard </title>
+  <!-- [NAVBAR 3] Estilos principales -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style/navbar.css">
+</head>
+<body>
+  <!-- [NAVBAR 4] Barra de navegación principal -->
+  <nav class="navbar-custom">
+    <!-- [NAVBAR 5] Menú hamburguesa, logo y nombre -->
+    <div class="navbar-left" style="display: flex; align-items: center; gap: 1rem;">
+      <button class="navbar-hamburger" id="hamburgerBtn" aria-label="Menú">
+        &#9776;
+      </button>
+      <a class="brand" href="../home.html" target="_parent" style="display: flex; align-items: center; text-decoration: none; gap: 0.4rem;">
+        <img class="brand-mark" src="../assets/logos/OIP Logo.webp" alt="Logo WorldCard" style="height: 20px; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.10);">
+        <span style="color: white; font-size: 0.92rem; font-weight: bold;">WorldCard</span>
+      </a>
+    </div>
+    <!-- [NAVBAR 6] Notificaciones y usuario -->
+    <div style="display: flex; align-items: center; gap: 1.2rem;">
+      <button class="navbar-bell" aria-label="Notificaciones">
+        <span class="bi bi-bell-fill">&#128276;</span>
+      </button>
+      <!-- [NAVBAR 7] Usuario y submenú -->
+      <div class="navbar-user" id="navbarUser">
+        <img src="../assets/imagenes/Mercedes%202.jpg" alt="Usuario" class="navbar-user-img">
+        <span class="navbar-user-name" id="navbarUserName">Nombre Usuario</span>
+        <div class="navbar-user-menu" id="userMenu">
+          <a href="#perfil">Perfil</a>
+          <a href="#cambiar-contrasena">Cambiar contraseña</a>
+          <a href="#cerrar-sesion">Cerrar sesión</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- [NAVBAR 8] Script para submenú usuario -->
+  <script>
+    // Mostrar/ocultar menú de usuario
+    const navbarUser = document.getElementById('navbarUser');
+    const userMenu = document.getElementById('userMenu');
+    const navbarUserName = document.getElementById('navbarUserName');
+    const currentUserName = localStorage.getItem('worldcardCurrentUserName');
+
+    if (currentUserName && navbarUserName) {
+      navbarUserName.textContent = currentUserName;
+    }
+
+    document.addEventListener('click', function(e) {
+      if (navbarUser.contains(e.target)) {
+        userMenu.classList.toggle('show');
+      } else {
+        userMenu.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>

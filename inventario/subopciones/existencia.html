@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Existencia | Inventario WorldCard</title>
+  <link rel="icon" href="../../assets/imagenes/sport-car.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/style/style.css">
+  <link rel="stylesheet" href="../../assets/style/dashboard.css">
+  <link rel="stylesheet" href="../../assets/style/inventario.css">
+  <link rel="stylesheet" href="../../assets/style/existencia.css">
+</head>
+<body>
+  <iframe src="../../navbar/navbar.html" class="navbar-frame" title="Navbar"></iframe>
+
+  <div class="dashboard-layout">
+    <iframe src="../../sidebar/sidebar.html?theme=dashboard&page=inventario" class="sidebar-frame" title="Sidebar"></iframe>
+
+    <main class="dashboard-container">
+      <div class="dashboard-header">
+        <div>
+          <span class="dashboard-title">Existencia de Inventario</span>
+          <p class="page-intro">Vista consolidada de stock disponible por categoria, estado y rotacion de unidades.</p>
+        </div>
+        <span class="page-badge">Stock total: 96 unidades</span>
+      </div>
+
+      <div class="dashboard-widgets">
+        <div class="widget">
+          <span class="widget-title">Disponibles</span>
+          <span class="widget-value">61</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Reservadas</span>
+          <span class="widget-value">18</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">En transito</span>
+          <span class="widget-value">11</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Stock critico</span>
+          <span class="widget-value">6</span>
+        </div>
+      </div>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Resumen por categoria</span>
+        <div class="table-shell">
+          <table class="dashboard-table inventory-table">
+            <thead>
+              <tr>
+                <th>Categoria</th>
+                <th>Referencia</th>
+                <th>Disponible</th>
+                <th>Minimo</th>
+                <th>Rotacion</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Frenos</td>
+                <td>Pastillas AMG</td>
+                <td>28</td>
+                <td>15</td>
+                <td>Alta</td>
+                <td><span class="status-chip status-chip--success">Saludable</span></td>
+              </tr>
+              <tr>
+                <td>Lubricacion</td>
+                <td>Filtro Ferrari</td>
+                <td>41</td>
+                <td>20</td>
+                <td>Media</td>
+                <td><span class="status-chip status-chip--success">Saludable</span></td>
+              </tr>
+              <tr>
+                <td>Energia</td>
+                <td>Bateria Audi R8</td>
+                <td>14</td>
+                <td>12</td>
+                <td>Alta</td>
+                <td><span class="status-chip status-chip--warning">Atencion</span></td>
+              </tr>
+              <tr>
+                <td>Transmision</td>
+                <td>Kit Lamborghini</td>
+                <td>9</td>
+                <td>10</td>
+                <td>Baja</td>
+                <td><span class="status-chip status-chip--danger">Critico</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Acciones recomendadas</span>
+        <div class="action-grid">
+          <div class="action-column">
+            <div class="widget action-card">
+              <span class="widget-title">Reabastecer</span>
+              <span class="action-copy">Programar compra de kits de transmision antes de 72 horas.</span>
+            </div>
+          </div>
+          <div class="action-column">
+            <div class="widget action-card">
+              <span class="widget-title">Auditoria</span>
+              <span class="action-copy">Cruzar stock fisico vs sistema en baterias y filtros premium.</span>
+            </div>
+          </div>
+          <div class="action-column">
+            <div class="widget action-card">
+              <span class="widget-title">Optimizacion</span>
+              <span class="action-copy">Reducir sobrestock de baja rotacion con promociones internas.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <iframe src="../../footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>

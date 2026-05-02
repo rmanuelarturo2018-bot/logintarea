@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sidebar</title>
+	<link rel="stylesheet" href="../assets/style/sidebar.css">
+	<script>
+		const params = new URLSearchParams(window.location.search);
+		if (params.get("theme") === "dashboard") {
+			const dashboardTheme = document.createElement("link");
+			dashboardTheme.rel = "stylesheet";
+			dashboardTheme.href = "../assets/style/sidebar-dashboard.css";
+			document.head.appendChild(dashboardTheme);
+		}
+	</script>
+</head>
+	<body>
+		<aside class="sidebar" aria-label="Menú principal">
+			<span class="sidebar-title">WorldCard</span>
+			<ul class="menu">
+				<li class="menu-item active" data-page="dashboard">
+					<a href="../dashboard.html" target="_parent">   
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<rect x="3" y="3" width="7" height="7"></rect>
+						<rect x="14" y="3" width="7" height="4"></rect>
+						<rect x="14" y="10" width="7" height="11"></rect>
+						<rect x="3" y="13" width="7" height="8"></rect>
+					</svg>
+					<span>Dashboard</span>
+				</a>
+			</li>
+
+				<li class="menu-item menu-item-expandable" id="inventario-menu" data-page="inventario">
+					<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="inventario-submenu">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M3 7h18"></path>
+						<path d="M6 7v13"></path>
+						<path d="M18 7v13"></path>
+						<path d="M3 20h18"></path>
+						<path d="M3 7l2-3h14l2 3"></path>
+					</svg>
+					<span>Inventario</span>
+					<span class="chevron" aria-hidden="true">⌄</span>
+				</button>
+				<ul class="submenu" id="inventario-submenu">
+					<li><a href="../inventario/inventario.html" target="_parent">Tablero</a></li>
+					<li><a href="../inventario/subopciones/ingresos.html" target="_parent">Ingresos</a></li>
+					<li><a href="../inventario/subopciones/egresos.html" target="_parent">Egresos</a></li>
+					<li><a href="../inventario/subopciones/existencia.html" target="_parent">Existencia</a></li>
+				</ul>
+			</li>
+
+				<li class="menu-item" data-page="ventas">
+					<a href="../ventas/ventas.html" target="_parent">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M4 6h2l2.2 10.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L21 9H8"></path>
+						<circle cx="10" cy="20" r="1.6"></circle>
+						<circle cx="18" cy="20" r="1.6"></circle>
+					</svg>
+					<span>Ventas</span>
+				</a>
+			</li>
+
+				<li class="menu-item" data-page="productos">
+					<a href="../ventas/productos.html" target="_parent">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M4 7h16v10H4z"></path>
+						<path d="M9 17v2"></path>
+						<path d="M15 17v2"></path>
+						<path d="M8 11h8"></path>
+					</svg>
+					<span>Productos</span>
+				</a>
+			</li>
+
+				<li class="menu-item" data-page="reportes">
+					<a href="../ventas/reportes.html" target="_parent">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M4 19h16"></path>
+						<path d="M7 16V9"></path>
+						<path d="M12 16V5"></path>
+						<path d="M17 16v-4"></path>
+					</svg>
+					<span>Reportes</span>
+				</a>
+			</li>
+
+				<li class="menu-item" data-page="users">
+					<a href="../users/usuarios.html" target="_parent">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"></path>
+							<circle cx="9.5" cy="7" r="3"></circle>
+						<path d="M22 21v-2a4 4 0 0 0-3-3.85"></path>
+						<path d="M16 3.15a3 3 0 0 1 0 5.7"></path>
+					</svg>
+					<span>Usuarios</span>
+				</a>
+			</li>
+		</ul>
+	</aside>
+	<script>
+		const currentPage = params.get("page");
+		const inventarioMenu = document.getElementById("inventario-menu");
+		const inventarioToggle = inventarioMenu?.querySelector(".menu-toggle");
+
+		if (currentPage) {
+			document.querySelectorAll(".menu-item").forEach((item) => {
+				item.classList.toggle("active", item.dataset.page === currentPage);
+			});
+
+			if (currentPage === "inventario") {
+				inventarioMenu?.classList.add("open");
+				inventarioToggle?.setAttribute("aria-expanded", "true");
+			}
+		}
+
+		inventarioToggle?.addEventListener("click", () => {
+			const isOpen = inventarioMenu.classList.toggle("open");
+			inventarioToggle.setAttribute("aria-expanded", String(isOpen));
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingresos | Inventario WorldCard</title>
+  <link rel="icon" href="../../assets/imagenes/sport-car.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/style/style.css">
+  <link rel="stylesheet" href="../../assets/style/dashboard.css">
+  <link rel="stylesheet" href="../../assets/style/inventario.css">
+  <link rel="stylesheet" href="../../assets/style/ingresos.css">
+</head>
+<body>
+  <iframe src="../../navbar/navbar.html" class="navbar-frame" title="Navbar"></iframe>
+
+  <div class="dashboard-layout">
+    <iframe src="../../sidebar/sidebar.html?theme=dashboard&page=inventario" class="sidebar-frame" title="Sidebar"></iframe>
+
+    <main class="dashboard-container">
+      <div class="dashboard-header">
+        <div>
+          <span class="dashboard-title">Ingresos de Inventario</span>
+          <p class="page-intro">Registro de unidades y repuestos que ingresan al almacen por compra, retorno o traslado.</p>
+        </div>
+        <span class="page-badge">Mes actual: 42 ingresos</span>
+      </div>
+
+      <div class="dashboard-widgets">
+        <div class="widget">
+          <span class="widget-title">Ingresos hoy</span>
+          <span class="widget-value">7</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Valor acumulado</span>
+          <span class="widget-value">USD 680K</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Proveedores activos</span>
+          <span class="widget-value">19</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Pendientes validar</span>
+          <span class="widget-value">3</span>
+        </div>
+      </div>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Registrar nuevo ingreso</span>
+        <form class="inventory-form inventory-form--three-columns">
+          <div class="form-field form-field--wide">
+            <input type="text" class="inventory-input" placeholder="Codigo (ej: ING-120)">
+          </div>
+          <div class="form-field form-field--wide">
+            <input type="text" class="inventory-input" placeholder="Producto o vehiculo">
+          </div>
+          <div class="form-field form-field--wide">
+            <input type="text" class="inventory-input" placeholder="Proveedor">
+          </div>
+          <div class="form-field">
+            <input type="number" class="inventory-input" placeholder="Cantidad">
+          </div>
+          <div class="form-field">
+            <input type="number" class="inventory-input" placeholder="Costo unitario">
+          </div>
+          <div class="form-field">
+            <input type="date" class="inventory-input">
+          </div>
+          <div class="form-field form-field--action">
+            <button type="submit" class="inventory-button">Guardar ingreso</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Ultimos ingresos registrados</span>
+        <div class="table-shell">
+          <table class="dashboard-table inventory-table">
+            <thead>
+              <tr>
+                <th>Codigo</th>
+                <th>Descripcion</th>
+                <th>Proveedor</th>
+                <th>Cantidad</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ING-120</td>
+                <td>Filtro de aceite Ferrari</td>
+                <td>AutoParts Elite</td>
+                <td>30</td>
+                <td>2026-04-22</td>
+                <td><span class="status-chip status-chip--success">Validado</span></td>
+              </tr>
+              <tr>
+                <td>ING-119</td>
+                <td>Pastillas de freno AMG</td>
+                <td>Drive Premium</td>
+                <td>20</td>
+                <td>2026-04-21</td>
+                <td><span class="status-chip status-chip--warning">En revision</span></td>
+              </tr>
+              <tr>
+                <td>ING-118</td>
+                <td>Bateria Audi R8</td>
+                <td>Volt Motors</td>
+                <td>12</td>
+                <td>2026-04-20</td>
+                <td><span class="status-chip status-chip--info">Pendiente</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <iframe src="../../footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- [LOGIN 1] Meta y recursos principales -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> WorldCard | Login</title>
+  <!-- [LOGIN 2] Favicon -->
+  <link rel="icon" href="../assets/imagenes/sport-car.png" type="image/png">
+  <!-- [LOGIN 3] Estilos principales -->
+  <link rel="stylesheet" href="../assets/style/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style/login.css">
+</head>
+<body>
+  <!-- [LOGIN 4] Card de login principal -->
+  <div class="login-container">
+    <div class="login-card">
+    <!-- [LOGIN 5] Logo y nombre de la empresa -->
+    <div class="login-brand">
+      <img src="../assets/logos/OIP Logo.webp" alt="Logo WorldCard" class="login-brand-logo">
+      <span class="login-brand-name">WorldCard</span>
+    </div>
+    <!-- [LOGIN 6] Título de la sección -->
+    <h2>Iniciar Sesión</h2>
+    <!-- [LOGIN 7] Formulario de acceso -->
+    <form id="loginForm">
+      <div class="mb-3">
+        <label for="usuario" class="form-label">Usuario</label>
+        <input type="text" class="form-control" id="usuario" placeholder="Ingresa tu usuario" required>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input type="password" class="form-control" id="password" placeholder="Ingresa tu contraseña" required>
+      </div>
+      <button type="submit" class="btn btn-login">Entrar</button>
+    </form>
+    <!-- [LOGIN 8] Pie de la card -->
+    <div class="login-footer">
+      ¿No tienes cuenta? <a href="registrar.html" class="login-register-link">Regístrate</a>
+    </div>
+    </div>
+  </div>
+
+  <script>
+    const loginForm = document.getElementById("loginForm");
+
+    loginForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const usuario = document.getElementById("usuario").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (usuario && password) {
+        localStorage.setItem("worldcardCurrentUserName", usuario);
+        window.location.href = "../dashboard.html";
+      }
+    });
+  </script>
+
+  <iframe src="../footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>

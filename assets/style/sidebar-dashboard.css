@@ -1,0 +1,19 @@
+:root {
+  --sidebar-bg: #020617;
+  --panel-bg: rgba(255, 255, 255, 0.05);
+  --text: #f7f7fb;
+  --muted: rgba(247, 247, 251, 0.72);
+  --accent: #f4b400;
+  --item-hover: rgba(244, 180, 0, 0.12);
+  --item-active: rgba(244, 180, 0, 0.2);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(244, 180, 0, 0.14), transparent 25%),
+    linear-gradient(180deg, #040914 0%, var(--sidebar-bg) 100%);
+}
+
+.sidebar {
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}

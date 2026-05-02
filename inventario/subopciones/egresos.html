@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Egresos | Inventario WorldCard</title>
+  <link rel="icon" href="../../assets/imagenes/sport-car.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/style/style.css">
+  <link rel="stylesheet" href="../../assets/style/dashboard.css">
+  <link rel="stylesheet" href="../../assets/style/inventario.css">
+  <link rel="stylesheet" href="../../assets/style/egresos.css">
+</head>
+<body>
+  <iframe src="../../navbar/navbar.html" class="navbar-frame" title="Navbar"></iframe>
+
+  <div class="dashboard-layout">
+    <iframe src="../../sidebar/sidebar.html?theme=dashboard&page=inventario" class="sidebar-frame" title="Sidebar"></iframe>
+
+    <main class="dashboard-container">
+      <div class="dashboard-header">
+        <div>
+          <span class="dashboard-title">Egresos de Inventario</span>
+          <p class="page-intro">Control de salidas por ventas, traslados y bajas operativas dentro del concesionario.</p>
+        </div>
+        <span class="page-badge">Mes actual: 27 egresos</span>
+      </div>
+
+      <div class="dashboard-widgets">
+        <div class="widget">
+          <span class="widget-title">Egresos hoy</span>
+          <span class="widget-value">5</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Unidades vendidas</span>
+          <span class="widget-value">14</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Traslados internos</span>
+          <span class="widget-value">8</span>
+        </div>
+        <div class="widget">
+          <span class="widget-title">Bajas tecnicas</span>
+          <span class="widget-value">2</span>
+        </div>
+      </div>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Registrar salida</span>
+        <form class="inventory-form inventory-form--three-columns">
+          <div class="form-field form-field--wide">
+            <input type="text" class="inventory-input" placeholder="Codigo (ej: EGR-091)">
+          </div>
+          <div class="form-field form-field--wide">
+            <input type="text" class="inventory-input" placeholder="Producto o vehiculo">
+          </div>
+          <div class="form-field form-field--wide">
+            <select class="inventory-input inventory-select">
+              <option value="">Motivo de salida</option>
+              <option>Venta</option>
+              <option>Traslado</option>
+              <option>Baja</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <input type="number" class="inventory-input" placeholder="Cantidad">
+          </div>
+          <div class="form-field">
+            <input type="text" class="inventory-input" placeholder="Responsable">
+          </div>
+          <div class="form-field">
+            <input type="date" class="inventory-input">
+          </div>
+          <div class="form-field form-field--action">
+            <button type="submit" class="inventory-button">Guardar egreso</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="dashboard-section">
+        <span class="dashboard-section-title">Ultimos egresos registrados</span>
+        <div class="table-shell">
+          <table class="dashboard-table inventory-table">
+            <thead>
+              <tr>
+                <th>Codigo</th>
+                <th>Descripcion</th>
+                <th>Motivo</th>
+                <th>Cantidad</th>
+                <th>Responsable</th>
+                <th>Fecha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>EGR-091</td>
+                <td>Ferrari F8 Tributo</td>
+                <td>Venta</td>
+                <td>1</td>
+                <td>Laura Gomez</td>
+                <td>2026-04-22</td>
+              </tr>
+              <tr>
+                <td>EGR-090</td>
+                <td>Kit de embrague Lamborghini</td>
+                <td>Traslado</td>
+                <td>3</td>
+                <td>Manuel Rivas</td>
+                <td>2026-04-21</td>
+              </tr>
+              <tr>
+                <td>EGR-089</td>
+                <td>Bateria Audi R8</td>
+                <td>Baja</td>
+                <td>2</td>
+                <td>David Leon</td>
+                <td>2026-04-20</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <iframe src="../../footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>

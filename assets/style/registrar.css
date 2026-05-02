@@ -1,0 +1,135 @@
+body {
+  background: #181818 url("../assets/imagenes/Mercedes 2.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 1.5rem 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(24, 24, 24, 0.78);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.register-container {
+  max-width: 520px;
+  width: 100%;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+  margin: auto;
+}
+
+.footer-frame {
+  width: 100%;
+  height: 64px;
+  border: none;
+  display: block;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.register-card {
+  background: rgba(34, 34, 34, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.32);
+  padding: 2rem;
+  color: #fff;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.login-brand-logo {
+  height: 26px;
+  margin-right: 8px;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-brand-name {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.register-container h2 {
+  text-align: center;
+  margin-bottom: 1.4rem;
+  color: #ffd600;
+}
+
+.form-control {
+  background: #181818;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.form-control:focus {
+  border-color: #ffd600;
+  box-shadow: 0 0 0 0.2rem rgba(255, 214, 0, 0.15);
+}
+
+.btn-register {
+  background: #ffd600;
+  color: #222;
+  width: 100%;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-top: 0.6rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-register:hover {
+  background: #fff;
+  color: #ffd600;
+}
+
+.register-message {
+  min-height: 1.2rem;
+  margin: 0.2rem 0 0;
+  font-size: 0.92rem;
+}
+
+.register-message-error {
+  color: #ff8a8a;
+}
+
+.register-message-success {
+  color: #9ef5b3;
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 1.2rem;
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.register-login-link {
+  color: #ffd600;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 1.5rem 1rem;
+  }
+}

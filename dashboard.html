@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- [DASHBOARD 1] Meta y recursos principales -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Concesionario WorldCard</title>
+  <link rel="icon" href="assets/imagenes/sport-car.png" type="image/png">
+  <link rel="stylesheet" href="assets/style/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style/dashboard.css">
+</head>
+<body>
+  <!-- [DASHBOARD 2] Navbar incrustado -->
+  <iframe src="navbar/navbar.html" style="width:100%;height:70px;border:none;overflow:hidden;" title="Navbar"></iframe>
+  <!-- [DASHBOARD 3] Layout con sidebar -->
+  <div class="dashboard-layout">
+    <iframe
+      src="sidebar/sidebar.html?theme=dashboard&page=dashboard"
+      class="sidebar-frame"
+      title="Sidebar"
+    ></iframe>
+
+    <!-- [DASHBOARD 4] Contenedor principal -->
+    <div class="dashboard-container">
+    <!-- [DASHBOARD 5] Encabezado -->
+    <div class="dashboard-header">
+      <span class="dashboard-title">Panel de Control</span>
+      <span>Bienvenido, <strong>Usuario</strong></span>
+    </div>
+    <!-- [DASHBOARD 6] Widgets principales -->
+    <div class="dashboard-widgets">
+      <div class="widget">
+        <span class="widget-title">Vehículos en inventario</span>
+        <span class="widget-value">1,000</span>
+      </div>
+      <div class="widget">
+        <span class="widget-title">Ventas este mes</span>
+        <span class="widget-value">500</span>
+      </div>
+      <div class="widget">
+        <span class="widget-title">Clientes registrados</span>
+        <span class="widget-value">1,500</span>
+      </div>
+      <div class="widget">
+        <span class="widget-title">Repuestos disponibles</span>
+        <span class="widget-value">1,024</span>
+      </div>
+    </div>
+    <!-- [DASHBOARD 7] Sección de últimas ventas -->
+    <div class="dashboard-section">
+      <span class="dashboard-section-title">Últimas ventas</span>
+      <div class="dashboard-table-responsive">
+        <table class="table dashboard-table">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Cliente</th>
+              <th>Vehículo</th>
+              <th>Monto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026-04-15</td>
+              <td>Juan Pérez</td>
+              <td>Mercedes-Benz E 63 S</td>
+              <td>$85,000</td>
+            </tr>
+            <tr>
+              <td>2026-04-14</td>
+              <td>María Gómez</td>
+              <td>Ferrari F8 Tributo</td>
+              <td>$250,000</td>
+            </tr>
+            <tr>
+              <td>2026-04-13</td>
+              <td>Carlos Ruiz</td>
+              <td>Audi R8</td>
+              <td>$120,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <!-- [DASHBOARD 8] Sección de alertas o notificaciones -->
+    <div class="dashboard-section">
+      <span class="dashboard-section-title">Alertas recientes</span>
+      <ul>
+        <li>Nuevo vehículo agregado al inventario.</li>
+        <li>Cliente registrado exitosamente.</li>
+        <li>Stock de repuestos actualizado.</li>
+      </ul>
+    </div>
+    </div>
+  </div>
+
+  <iframe src="footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>

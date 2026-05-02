@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Usuarios | Concesionario WorldCard</title>
+	<link rel="icon" href="../assets/imagenes/sport-car.png" type="image/png">
+	<link rel="stylesheet" href="../assets/style/style.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="../assets/style/dashboard.css">
+	<link rel="stylesheet" href="../assets/style/users.css">
+</head>
+<body>
+	<iframe src="../navbar/navbar.html" class="navbar-frame" title="Navbar"></iframe>
+
+	<div class="dashboard-layout users-layout">
+		<iframe
+			src="../sidebar/sidebar.html?theme=dashboard&page=users"
+			class="sidebar-frame"
+			title="Sidebar"
+		></iframe>
+
+		<main class="dashboard-container users-container">
+			<div class="dashboard-header users-header">
+				<div>
+					<span class="dashboard-title">Usuarios</span>
+					<p class="users-subtitle">Administra perfiles, accesos, actividad reciente y coordinación del equipo interno.</p>
+				</div>
+				<span class="users-summary">124 cuentas activas • 9 roles operativos</span>
+			</div>
+
+			<div class="dashboard-widgets">
+				<div class="widget">
+					<span class="widget-title">Activos</span>
+					<span class="widget-value">124</span>
+				</div>
+				<div class="widget">
+					<span class="widget-title">Nuevos este mes</span>
+					<span class="widget-value">18</span>
+				</div>
+				<div class="widget">
+					<span class="widget-title">Administradores</span>
+					<span class="widget-value">12</span>
+				</div>
+				<div class="widget">
+					<span class="widget-title">Pendientes por aprobar</span>
+					<span class="widget-value">7</span>
+				</div>
+			</div>
+
+			<section class="dashboard-section">
+				<span class="dashboard-section-title">Roles del equipo</span>
+				<div class="user-role-grid">
+					<article class="user-role-card">
+						<span class="user-role-tag">Administración</span>
+						<h3>Supervisores generales</h3>
+						<p>Gestionan accesos, reportes críticos, auditorías y parametrización de módulos.</p>
+					</article>
+					<article class="user-role-card">
+						<span class="user-role-tag">Comercial</span>
+						<h3>Asesores de ventas</h3>
+						<p>Registran prospectos, cotizaciones, cierres, entregas y seguimiento postventa.</p>
+					</article>
+					<article class="user-role-card">
+						<span class="user-role-tag">Operaciones</span>
+						<h3>Equipo de inventario</h3>
+						<p>Actualizan entradas, salidas, stock disponible y control documental por unidad.</p>
+					</article>
+				</div>
+			</section>
+
+			<section class="dashboard-section">
+				<span class="dashboard-section-title">Usuarios registrados</span>
+				<div class="dashboard-table-responsive">
+					<table class="table dashboard-table user-table">
+						<thead>
+							<tr>
+								<th>Usuario</th>
+								<th>Cargo</th>
+								<th>Área</th>
+								<th>Último acceso</th>
+								<th>Estado</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Laura Gómez</td>
+								<td>Coordinadora comercial</td>
+								<td>Ventas</td>
+								<td>2026-04-22 16:35</td>
+								<td><span class="user-badge badge-online">Activo</span></td>
+							</tr>
+							<tr>
+								<td>Manuel Rivas</td>
+								<td>Supervisor de inventario</td>
+								<td>Inventario</td>
+								<td>2026-04-22 15:58</td>
+								<td><span class="user-badge badge-review">Revisión</span></td>
+							</tr>
+							<tr>
+								<td>Paola Pérez</td>
+								<td>Ejecutiva senior</td>
+								<td>Ventas</td>
+								<td>2026-04-22 14:42</td>
+								<td><span class="user-badge badge-online">Activo</span></td>
+							</tr>
+							<tr>
+								<td>David León</td>
+								<td>Analista financiero</td>
+								<td>Administración</td>
+								<td>2026-04-21 18:12</td>
+								<td><span class="user-badge badge-blocked">Suspendido</span></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<section class="dashboard-section users-bottom-grid">
+				<div class="user-panel">
+					<span class="dashboard-section-title">Permisos destacados</span>
+					<ul class="user-list">
+						<li><strong>Dashboard ejecutivo:</strong> Acceso para gerencia, supervisores y analistas senior.</li>
+						<li><strong>Inventario:</strong> Edición de stock, movimientos, costos y disponibilidad por sede.</li>
+						<li><strong>Ventas:</strong> Gestión de leads, pipeline, facturación y tareas de seguimiento.</li>
+						<li><strong>Auditoría:</strong> Consulta histórica de accesos, cambios y validaciones del sistema.</li>
+					</ul>
+				</div>
+
+				<div class="user-panel">
+					<span class="dashboard-section-title">Crear usuario</span>
+					<form class="user-form">
+						<input type="text" name="nombre" placeholder="Nombre completo" required>
+						<input type="email" name="correo" placeholder="Correo corporativo" required>
+						<select name="rol" required>
+							<option value="">Selecciona un rol</option>
+							<option value="admin">Administrador</option>
+							<option value="ventas">Ventas</option>
+							<option value="inventario">Inventario</option>
+							<option value="soporte">Soporte</option>
+						</select>
+						<button type="submit">Registrar usuario</button>
+					</form>
+				</div>
+			</section>
+		</main>
+	</div>
+
+	<iframe src="../footer.html" class="footer-frame" title="Footer"></iframe>
+</body>
+</html>
